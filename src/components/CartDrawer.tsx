@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { X, Trash2, Plus, Minus, ArrowRight, ShieldCheck, Check, ShoppingBag, Sparkles, Truck } from 'lucide-react';
 import { CartItem, MotiveUser } from '../types';
 import { ProductSilhouette } from './ProductSilhouette';
+import { MotiveLogo } from './MotiveLogo';
 
 interface CartDrawerProps {
   isOpen: boolean;
@@ -108,7 +109,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
               className="bg-neutral-950 text-white px-5 py-2.5 flex items-center justify-between cursor-pointer hover:bg-neutral-900 transition-colors"
             >
               <div className="flex items-center gap-2 text-xs">
-                <span className="w-4 h-4 rounded-xs bg-white text-neutral-950 font-bold flex items-center justify-center text-[10px]">[M]</span>
+                <MotiveLogo size={24} variant="inverted" />
                 <span className="font-mono">Have Motive Pass? Save 15% now</span>
               </div>
               <ArrowRight className="w-3.5 h-3.5 text-neutral-300" />

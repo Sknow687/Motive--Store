@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, ChevronRight, User, Heart, Settings, LogOut, ArrowLeft } from 'lucide-react';
 import { MotiveUser } from '../types';
+import { MotiveLogo } from './MotiveLogo';
 
 interface AccountDrawerProps {
   isOpen: boolean;
@@ -46,14 +47,7 @@ export const AccountDrawer: React.FC<AccountDrawerProps> = ({
                 >
                   <ArrowLeft className="w-4 h-4" />
                 </button>
-                <div className="flex items-center gap-2">
-                  <div className="w-6 h-6 bg-black text-white flex items-center justify-center font-bold text-xs italic">
-                    M
-                  </div>
-                  <h3 className="font-display font-black text-sm uppercase tracking-wider text-black">
-                    MOTIVE
-                  </h3>
-                </div>
+                <MotiveLogo size={36} />
               </div>
             ) : (
               <h2 className="font-sans font-bold text-base text-neutral-900">
@@ -129,12 +123,8 @@ export const AccountDrawer: React.FC<AccountDrawerProps> = ({
                   className="p-3.5 border border-neutral-300 rounded-lg flex items-center justify-between cursor-pointer hover:border-neutral-400 hover:shadow-xs transition-all"
                 >
                   <div className="flex items-center gap-3">
-                    {/* Small Circular Motive Pass Badge */}
-                    <div className="w-11 h-11 rounded-full border border-neutral-900 flex flex-col items-center justify-center p-1 relative shrink-0">
-                      <span className="text-[6px] font-mono font-bold uppercase tracking-wider text-neutral-900">MOTIVE</span>
-                      <span className="font-bold text-[10px] leading-tight text-neutral-950 font-display italic">M</span>
-                      <span className="text-[6px] font-mono font-bold uppercase tracking-wider text-neutral-900">PASS</span>
-                    </div>
+                    {/* Unified MOTIVE Logo */}
+                    <MotiveLogo size={46} />
                     <div>
                       <h4 className="font-sans font-bold text-xs text-neutral-950 leading-tight">
                         MOTIVE Pass

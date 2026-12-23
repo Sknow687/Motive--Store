@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowUpRight, Plus, Minus, Info } from 'lucide-react';
 import { CartItem, MotiveUser } from '../types';
 import { PRODUCTS } from '../data/products';
 import { ProductSilhouette } from './ProductSilhouette';
+import { MotiveLogo } from './MotiveLogo';
 
 interface CartPageProps {
   items: CartItem[];
@@ -173,48 +174,8 @@ export const CartPage: React.FC<CartPageProps> = ({
             {/* Top Box — Have an Account? */}
             <div className="bg-[#F7F7F8] rounded-md p-5 border border-neutral-200/70">
               <div className="flex items-start gap-4">
-                {/* Circular MOTIVE / PASS Badge */}
-                <div className="w-12 h-12 relative flex items-center justify-center shrink-0 mt-0.5">
-                  <svg viewBox="0 0 100 100" className="w-full h-full select-none">
-                    <defs>
-                      <path
-                        id="cartPassTopArc"
-                        d="M 18,50 A 32,32 0 0,1 82,50"
-                        fill="none"
-                      />
-                      <path
-                        id="cartPassBottomArc"
-                        d="M 22,50 A 28,28 0 0,0 78,50"
-                        fill="none"
-                      />
-                    </defs>
-                    <circle
-                      cx="50"
-                      cy="50"
-                      r="44"
-                      fill="#ffffff"
-                      stroke="#18181b"
-                      strokeWidth="2"
-                    />
-                    <text className="text-[9px] font-mono font-bold tracking-[0.22em] fill-neutral-950 uppercase">
-                      <textPath href="#cartPassTopArc" startOffset="50%" textAnchor="middle">
-                        MOTIVE
-                      </textPath>
-                    </text>
-                    <text className="text-[9px] font-mono font-bold tracking-[0.22em] fill-neutral-950 uppercase">
-                      <textPath href="#cartPassBottomArc" startOffset="50%" textAnchor="middle">
-                        PASS
-                      </textPath>
-                    </text>
-                  </svg>
-                  <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                    <div className="w-4 h-4 bg-black text-white flex items-center justify-center rounded-[1px]">
-                      <span className="font-display font-black text-[9px] italic leading-none">
-                        M
-                      </span>
-                    </div>
-                  </div>
-                </div>
+                {/* Unified MOTIVE Logo */}
+                <MotiveLogo size={52} className="mt-0.5" />
 
                 {/* Copy */}
                 <div className="min-w-0">

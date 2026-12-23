@@ -1,6 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { Search, ShoppingBag, User, X, Menu, ArrowRight } from 'lucide-react';
 import { ProductCategory, MotiveUser } from '../types';
+import { MotiveLogo } from './MotiveLogo';
 
 interface NavbarProps {
   activeCategory: ProductCategory | 'About' | 'Sale' | 'Kids';
@@ -47,21 +48,14 @@ export const Navbar: React.FC<NavbarProps> = ({
       <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-6 xl:px-12">
         <div className="h-20 flex items-center justify-between gap-4">
           
-          {/* Left: Original Name MOTIVE with [M] Monogram */}
-          <div className="flex items-center gap-3 shrink-0">
+          {/* Left: Unified MOTIVE Logo (square + circle + M + MOTIVE contained inside) */}
+          <div className="flex items-center shrink-0">
             <button
               onClick={() => onSelectCategory('Shop the Season')}
-              className="flex items-center gap-2.5 text-left focus:outline-none cursor-pointer group"
+              className="flex items-center focus:outline-none cursor-pointer transition-opacity hover:opacity-85"
+              aria-label="MOTIVE home"
             >
-              {/* Original [M] Monogram Badge */}
-              <div className="w-9 h-9 bg-black text-white flex items-center justify-center font-display font-black text-lg italic leading-none rounded-none shadow-xs group-hover:bg-neutral-800 transition-colors">
-                <span>M</span>
-              </div>
-              
-              {/* Original Name: MOTIVE */}
-              <span className="font-display font-black text-2xl tracking-tight text-black uppercase block leading-none">
-                MOTIVE
-              </span>
+              <MotiveLogo size={48} />
             </button>
           </div>
 

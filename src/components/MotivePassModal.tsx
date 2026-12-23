@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, Tag, Check } from 'lucide-react';
 import { MotiveUser } from '../types';
+import { MotiveLogo } from './MotiveLogo';
 
 interface MotivePassModalProps {
   isOpen: boolean;
@@ -91,61 +92,12 @@ export const MotivePassModal: React.FC<MotivePassModalProps> = ({
           <X className="w-4 h-4 text-neutral-700 stroke-[2]" />
         </button>
 
-        {/* Circular MOTIVE / PASS curved-text badge with [M] in the center (Exact match to Screenshot 8) */}
+        {/* Unified MOTIVE Logo Emblem */}
         <div className="flex flex-col items-center justify-center pt-2 mb-6">
-          <div className="w-24 h-24 relative flex items-center justify-center">
-            {/* SVG Circular Badge with Top curved 'MOTIVE', Center [M], Bottom curved 'PASS' */}
-            <svg viewBox="0 0 100 100" className="w-full h-full select-none">
-              <defs>
-                {/* Top semicircle path for MOTIVE */}
-                <path
-                  id="textPathTop"
-                  d="M 18,50 A 32,32 0 0,1 82,50"
-                  fill="none"
-                />
-                {/* Bottom semicircle path for PASS */}
-                <path
-                  id="textPathBottom"
-                  d="M 22,50 A 28,28 0 0,0 78,50"
-                  fill="none"
-                />
-              </defs>
-
-              {/* Outer Circular Ring */}
-              <circle
-                cx="50"
-                cy="50"
-                r="44"
-                fill="none"
-                stroke="#18181b"
-                strokeWidth="1.5"
-              />
-
-              {/* Top Curved Text: MOTIVE */}
-              <text className="text-[8px] font-mono font-bold tracking-[0.25em] fill-neutral-950 uppercase">
-                <textPath href="#textPathTop" startOffset="50%" textAnchor="middle">
-                  MOTIVE
-                </textPath>
-              </text>
-
-              {/* Bottom Curved Text: PASS */}
-              <text className="text-[8px] font-mono font-bold tracking-[0.25em] fill-neutral-950 uppercase">
-                <textPath href="#textPathBottom" startOffset="50%" textAnchor="middle">
-                  PASS
-                </textPath>
-              </text>
-            </svg>
-
-            {/* Central Solid Black Square with Bold White M */}
-            <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-              <div className="w-8 h-8 bg-black text-white flex items-center justify-center rounded-xs shadow-xs">
-                <span className="font-display font-black text-base italic leading-none">M</span>
-              </div>
-            </div>
-          </div>
+          <MotiveLogo size={96} />
 
           {/* Heading: Sign in or Join for Free */}
-          <h2 className="font-sans font-bold text-2xl text-neutral-950 mt-4 text-center tracking-tight">
+          <h2 className="font-sans font-bold text-2xl text-neutral-950 mt-5 text-center tracking-tight">
             Sign in or Join for Free
           </h2>
         </div>

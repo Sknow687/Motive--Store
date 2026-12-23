@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Heart, ExternalLink, Check, ShoppingBag } from 'lucide-react';
 import { Product, ColorSwatch } from '../types';
 import { ProductSilhouette } from './ProductSilhouette';
+import { MotiveLogo } from './MotiveLogo';
 
 interface ProductCardProps {
   product: Product;
@@ -74,10 +75,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               />
             </div>
           ) : (
-            <div className="flex flex-col items-center justify-center space-y-2 select-none">
-              <div className="w-12 h-12 bg-black text-white flex items-center justify-center rounded-xs shadow-md">
-                <span className="font-display font-black text-xl italic tracking-tighter">M</span>
-              </div>
+            <div className="flex flex-col items-center justify-center space-y-2.5 select-none">
+              <MotiveLogo size={68} />
               <span className="text-[11px] font-sans text-neutral-600 tracking-wide font-medium">
                 Image coming soon
               </span>

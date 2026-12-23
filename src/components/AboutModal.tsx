@@ -1,5 +1,6 @@
 import React from 'react';
 import { X, ShieldCheck, Compass, Wind, Layers, ArrowRight } from 'lucide-react';
+import { MotiveLogo } from './MotiveLogo';
 
 interface AboutModalProps {
   isOpen: boolean;
@@ -23,18 +24,11 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose, onOpenP
           <X className="w-4 h-4" />
         </button>
 
-        <div className="flex items-center gap-3 mb-6">
-          <div className="w-9 h-9 bg-neutral-950 text-white rounded-xs flex items-center justify-center font-display font-black text-sm">
-            [M]
-          </div>
-          <div>
-            <h2 className="font-display font-black text-xl text-neutral-950 uppercase tracking-widest leading-none">
-              MOTIVE
-            </h2>
-            <p className="text-xs font-mono text-neutral-500 uppercase tracking-wider mt-0.5">
-              Find what moves you.
-            </p>
-          </div>
+        <div className="flex items-center gap-4 mb-6">
+          <MotiveLogo size={52} />
+          <p className="text-xs font-mono text-neutral-500 uppercase tracking-wider">
+            Find what moves you.
+          </p>
         </div>
 
         <div className="space-y-6 text-sm text-neutral-700 leading-relaxed">

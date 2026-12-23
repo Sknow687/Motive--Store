@@ -1,0 +1,6 @@
+{
+  "name": "MOTIVE — Find What Moves You",
+  "description": "High-performance technical apparel and gear featuring custom dynamic SVG silhouettes, two-tier navigation, interactive color swatches, 60fps marquee, and circular MOTIVE PASS sign-in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
